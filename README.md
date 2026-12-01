@@ -1,5 +1,8 @@
 # ArtiSAN-AI — AI Story Weaver MVP
 
+**Live demo:** https://artisan-ai-v2-a4186.web.app/
+**Screenshots:** [portfolio/README.md](portfolio/README.md)
+
 AI-powered SaaS that turns handmade products into market-ready listings. **AI as a story translator:** Google Vision AI studies the product photo, then Gemini (Vertex AI) translates the artisan's own product knowledge into three ready-to-post stories.
 
 ## The 3-story weave
